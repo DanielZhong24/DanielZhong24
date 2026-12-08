@@ -4,4 +4,4 @@
 * Fluent in English & Chinese
 
 **Reach out to me**
-* [LinkedIn](https://www.linkedin.com/in/jinyang-zhong06/)
+* [LinkedIn](https://www.linkedin.com/in/danielzhong06/)
